@@ -1,0 +1,14 @@
+Bundled 3D models
+
+Kenney asset kits (Car Kit, City Kit Commercial, City Kit Suburban, Nature Kit, City Kit Roads, Retro Urban Kit)
+Source: Kenney (kenney.nl), mirrored as self-contained GLB files
+License: Creative Commons Zero 1.0 (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Low-Floor City Bus
+Source: tevy.dev / city-bus v1 LOD1
+License: Creative Commons Zero 1.0 (CC0)
+https://tevy.dev/models/city-bus
+
+These files are stored locally in public/models and copied into dist/ at build time.
+The city bus uses KTX2 textures and meshopt compression; the Basis transcoder is bundled locally in public/basis from Three.js.
